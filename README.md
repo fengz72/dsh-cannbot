@@ -7,7 +7,13 @@
 ### 桌面版（Windows / macOS）
 
 1. 打开 DeepSeek Harness 的 **插件 → 添加插件**。如果看到安装方式菜单，选择 **安装第三方插件**。
-2. 粘贴下面的 Git 地址，确认包名为 `dsh-cannbot`，安装后点击 **立即启用**。
+2. 粘贴下面的 GitHub 源码压缩包地址，安装完成后点击 **立即启用**。使用该地址无需在电脑上安装 Git。
+
+   ```text
+   https://codeload.github.com/fengz72/dsh-cannbot/tar.gz/refs/heads/main?download=dsh-cannbot.tar.gz
+   ```
+
+   如果已安装 Git，也可以使用仓库地址。两种方式任选一种即可。
 
    ```text
    https://github.com/fengz72/dsh-cannbot.git
@@ -16,7 +22,7 @@
 3. 在 **设置 → CANNBOT** 输入自己的 VK，点击 **登录并验证**。如果设置页尚未出现，完全退出并重新启动 DSH。
 4. 在新会话的模型选择器中选择 **CANNBOT** 分组下的模型。插件保留现有默认模型。
 
-安装时需要能访问 GitHub 和 npm 依赖源。请勿在安装地址中填写密钥。若当前 profile 已启用 `dsh-cannbot-connect`，先停用它，两个插件都注册 `cannbot`。若已从本地目录安装 `dsh-cannbot`，可继续使用原安装。要改为 Git 来源，请先卸载同名插件再添加上述地址。
+两个地址都指向 `main` 分支，安装时获取该分支的当前版本。安装需要能访问 GitHub 和 npm 依赖源。请勿在安装地址中填写密钥。若当前 profile 已启用 `dsh-cannbot-connect`，先停用它，两个插件都注册 `cannbot`。若已从本地目录安装 `dsh-cannbot`，可继续使用原安装。要改为 Git 来源，请先卸载同名插件再添加上述地址。
 
 ### Web 版
 
