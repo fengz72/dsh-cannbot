@@ -1,0 +1,3 @@
+- insert:
+    - id: llm-cannbot
+      name: dsh-cannbot

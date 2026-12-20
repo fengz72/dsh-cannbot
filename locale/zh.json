@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CANNBOT",
+    "description": "使用 Virtual Key 直连 CANNBOT，自动续期并同步模型。支持工具调用、流式输出和图片输入。"
+  }
+}
